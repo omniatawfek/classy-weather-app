@@ -4,11 +4,6 @@ A simple React weather application built using class components.
 The app allows users to search for any location and view the 7-day weather forecast including daily temperatures, weather codes, and icons.
 
 ---
-
-## 🔗 Live Demo
-
-## 👉 **Project Link:** https://lnxlk01k-3000.uks1.devtunnels.ms/
-
 ## ✨ Features
 
 - 🔍 Search for any location
